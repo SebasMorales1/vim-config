@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =0
+let g:netrw_dirhist_0='/home/juan/zDev/sdl_shoot'
+let g:netrw_dirhist_9='/home/juan/.vim'
+let g:netrw_dirhist_8='/home/juan'
+let g:netrw_dirhist_7='/home/juan/zDev'
+let g:netrw_dirhist_6='/home/juan/zDev/sdl_shoot'
+let g:netrw_dirhist_5='/home/juan/.vim'
+let g:netrw_dirhist_4='/home/juan'
+let g:netrw_dirhist_3='/home/juan/zDev'
+let g:netrw_dirhist_2='/home/juan/zDev/sdl_shoot'
+let g:netrw_dirhist_1='/home/juan/.vim'
